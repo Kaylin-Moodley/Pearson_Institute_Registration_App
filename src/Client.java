@@ -25,7 +25,7 @@ import javax.swing.SwingUtilities;
 
 public class Client extends JFrame implements ActionListener {
 
-    private static final String RMI_HOST = "localhost";
+    private static final String RMI_HOST = "127.0.0.1";
     private static final int RMI_PORT = 8080;
     private static final String SERVICE_NAME = "ConnectInterface";
 
